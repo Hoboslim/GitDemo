@@ -5,3 +5,4 @@ The Fllowship of the Ring:
 - Gandalf
 - Aragon
 - Niglas
+- Gimli
