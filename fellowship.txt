@@ -1,3 +1,7 @@
 The Fllowship of the Ring:
 - Frodo
 - Sam
+- Bilbo
+- Gandalf
+- Aragon
+- Niglas
